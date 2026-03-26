@@ -1,0 +1,163 @@
+[
+  {
+    "id": "claude-code",
+    "name": "Claude Code",
+    "category": "ai-coding",
+    "description": "Anthropic's agentic coding tool for the terminal",
+    "installMethods": [{ "platform": "all", "packageManager": "npm", "command": "npm install -g @anthropic-ai/claude-code", "requiresSudo": false }],
+    "detectCommand": "claude --version",
+    "featured": true,
+    "popularity": 9500,
+    "postInstall": { "message": "Run `claude` to start.", "requiresApiKey": { "provider": "anthropic", "envVar": "ANTHROPIC_API_KEY" } }
+  },
+  {
+    "id": "codex-cli",
+    "name": "Codex CLI",
+    "category": "ai-coding",
+    "description": "OpenAI's coding agent for the terminal",
+    "installMethods": [{ "platform": "all", "packageManager": "npm", "command": "npm install -g @openai/codex", "requiresSudo": false }],
+    "detectCommand": "codex --version",
+    "featured": true,
+    "popularity": 8000
+  },
+  {
+    "id": "gemini-cli",
+    "name": "Gemini CLI",
+    "category": "ai-coding",
+    "description": "Google's AI coding assistant for the terminal",
+    "installMethods": [{ "platform": "all", "packageManager": "npm", "command": "npm install -g @google/gemini-cli", "requiresSudo": false }],
+    "detectCommand": "gemini --version",
+    "featured": false,
+    "popularity": 7000
+  },
+  {
+    "id": "fzf",
+    "name": "fzf",
+    "category": "productivity",
+    "description": "Blazing-fast fuzzy finder for files, history, and more",
+    "installMethods": [{ "platform": "macos", "packageManager": "brew", "command": "brew install fzf", "requiresSudo": false }],
+    "detectCommand": "fzf --version",
+    "featured": false,
+    "popularity": 8200
+  },
+  {
+    "id": "ripgrep",
+    "name": "ripgrep",
+    "category": "productivity",
+    "description": "Ultra-fast regex search tool (rg)",
+    "installMethods": [{ "platform": "macos", "packageManager": "brew", "command": "brew install ripgrep", "requiresSudo": false }],
+    "detectCommand": "rg --version",
+    "featured": false,
+    "popularity": 8100
+  },
+  {
+    "id": "bat",
+    "name": "bat",
+    "category": "productivity",
+    "description": "A cat clone with syntax highlighting and git integration",
+    "installMethods": [{ "platform": "macos", "packageManager": "brew", "command": "brew install bat", "requiresSudo": false }],
+    "detectCommand": "bat --version",
+    "featured": false,
+    "popularity": 7800
+  },
+  {
+    "id": "eza",
+    "name": "eza",
+    "category": "productivity",
+    "description": "Modern replacement for ls with colors and git status",
+    "installMethods": [{ "platform": "macos", "packageManager": "brew", "command": "brew install eza", "requiresSudo": false }],
+    "detectCommand": "eza --version",
+    "featured": false,
+    "popularity": 7500
+  },
+  {
+    "id": "zoxide",
+    "name": "zoxide",
+    "category": "productivity",
+    "description": "Smarter cd command that learns your habits",
+    "installMethods": [{ "platform": "macos", "packageManager": "brew", "command": "brew install zoxide", "requiresSudo": false }],
+    "detectCommand": "zoxide --version",
+    "featured": false,
+    "popularity": 7200
+  },
+  {
+    "id": "starship",
+    "name": "Starship",
+    "category": "shell",
+    "description": "Minimal, fast cross-shell prompt with smart defaults",
+    "installMethods": [{ "platform": "macos", "packageManager": "brew", "command": "brew install starship", "requiresSudo": false }],
+    "detectCommand": "starship --version",
+    "featured": false,
+    "popularity": 7600
+  },
+  {
+    "id": "docker",
+    "name": "Docker",
+    "category": "devops",
+    "description": "Container platform for building and running applications",
+    "installMethods": [{ "platform": "macos", "packageManager": "brew", "command": "brew install --cask docker", "requiresSudo": false }],
+    "detectCommand": "docker --version",
+    "featured": false,
+    "popularity": 9000
+  },
+  {
+    "id": "kubectl",
+    "name": "kubectl",
+    "category": "devops",
+    "description": "Kubernetes command-line tool",
+    "installMethods": [{ "platform": "macos", "packageManager": "brew", "command": "brew install kubectl", "requiresSudo": false }],
+    "detectCommand": "kubectl version --client --short 2>/dev/null || kubectl version --client",
+    "featured": false,
+    "popularity": 8000
+  },
+  {
+    "id": "terraform",
+    "name": "Terraform",
+    "category": "devops",
+    "description": "Infrastructure as code for cloud resources",
+    "installMethods": [{ "platform": "macos", "packageManager": "brew", "command": "brew install terraform", "requiresSudo": false }],
+    "detectCommand": "terraform --version",
+    "featured": false,
+    "popularity": 7800
+  },
+  {
+    "id": "httpie",
+    "name": "HTTPie",
+    "category": "network",
+    "description": "Modern, user-friendly HTTP client for the terminal",
+    "installMethods": [{ "platform": "macos", "packageManager": "brew", "command": "brew install httpie", "requiresSudo": false }],
+    "detectCommand": "http --version",
+    "featured": false,
+    "popularity": 6800
+  },
+  {
+    "id": "ngrok",
+    "name": "ngrok",
+    "category": "network",
+    "description": "Expose local servers to the internet with a public URL",
+    "installMethods": [{ "platform": "macos", "packageManager": "brew", "command": "brew install ngrok", "requiresSudo": false }],
+    "detectCommand": "ngrok version",
+    "featured": false,
+    "popularity": 7000
+  },
+  {
+    "id": "nvm",
+    "name": "nvm",
+    "category": "package-manager",
+    "description": "Node.js version manager",
+    "installMethods": [{ "platform": "all", "packageManager": "curl", "command": "curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.0/install.sh | bash", "requiresSudo": false }],
+    "detectCommand": "nvm --version",
+    "featured": false,
+    "popularity": 8500
+  },
+  {
+    "id": "pyenv",
+    "name": "pyenv",
+    "category": "package-manager",
+    "description": "Python version manager",
+    "installMethods": [{ "platform": "macos", "packageManager": "brew", "command": "brew install pyenv", "requiresSudo": false }],
+    "detectCommand": "pyenv --version",
+    "featured": false,
+    "popularity": 7000
+  }
+]
